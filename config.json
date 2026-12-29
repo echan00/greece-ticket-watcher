@@ -1,0 +1,17 @@
+{
+  "timezone": "Europe/Athens",
+  "sites": [
+    {
+      "name": "Olympiacos",
+      "url": "https://www.olympiacos.org/news/eisitiria/",
+      "start": "2027-01-08",
+      "keywords": ["Λεβαδειακός", "Λεβαδειακό"]
+    },
+    {
+      "name": "Panathinaikos",
+      "url": "https://www.pao.gr/category/fc/",
+      "start": "2027-01-15",
+      "keywords": ["Ολυμπιακός", "τον Ολυμπιακό"]
+    }
+  ]
+}
